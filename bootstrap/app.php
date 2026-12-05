@@ -13,7 +13,7 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        if (app()->environment('production')) {
+        if (getenv('APP_ENV') === 'production') {
             // Render terminates TLS; trust only the immediate ingress proxy's scheme.
             // Production HTTP traffic must reach this container through Render.
             $middleware->trustProxies(
