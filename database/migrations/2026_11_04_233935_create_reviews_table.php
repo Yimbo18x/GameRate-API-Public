@@ -13,7 +13,7 @@ return new class extends Migration
             $table->id();
             $table->foreignId('user_id')->constrained('users')->cascadeOnDelete();
             $table->foreignId('game_id')->constrained('games')->cascadeOnDelete();
-            $table->unsignedTinyInteger('score');
+            $table->unsignedSmallInteger('score');
             $table->text('comment')->nullable();
             $table->timestamps();
 
