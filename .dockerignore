@@ -57,6 +57,11 @@
 **/*.tar.gz
 bootstrap/cache/**
 storage/**
+!storage/
+!storage/app/
+!storage/app/public/
+!storage/app/public/games/
+!storage/app/public/games/**
 public/storage
 public/hot
 public/build
